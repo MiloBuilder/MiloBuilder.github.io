@@ -17,6 +17,12 @@
     "category": "Sports"
   },
     {
+    "name": "Dumb Ways to Die",
+    "url": "https://milobuilder.github.io/Gamepack/dumbways2die",
+    "image": "/icons/dumbways2die.png",
+    "category": "Puzzle"
+  },
+    {
     "name": "Crossy Road",
     "url": "https://milobuilder.github.io/Gamepack/crossyroad",
     "image": "https://assets-prd.ignimgs.com/2023/03/04/crossyroad-1677896516603.jpg"
