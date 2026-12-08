@@ -13,7 +13,8 @@
   {
     "name": "Jetski Race",
     "url": "https://milobuilder.github.io/Gamepack/jetskirace",
-    "image": "/icons/jetskirace.webp"
+    "image": "/icons/jetskirace.webp",
+    "category": "Sports"
   },
     {
     "name": "Crossy Road",
