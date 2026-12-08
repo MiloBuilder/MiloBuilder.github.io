@@ -23,6 +23,12 @@
     "category": "Puzzle"
   },
     {
+    "name": "Tung Sahur Horror",
+    "url": "https://milobuilder.github.io/Gamepack/tungtunghorror",
+    "image": "/icons/tungsahurhorror.jpeg",
+    "category": "Puzzle"
+  },
+    {
     "name": "Crossy Road",
     "url": "https://milobuilder.github.io/Gamepack/crossyroad",
     "image": "https://assets-prd.ignimgs.com/2023/03/04/crossyroad-1677896516603.jpg"
