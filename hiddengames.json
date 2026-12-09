@@ -26,6 +26,11 @@
     "url": "https://milobuilder.github.io/Gamepack/escaperoad",
     "image": "/icons/escape-road.webp"
   },
+  {
+    "name": "Escape Road 2",
+    "url": "https://milobuilder.github.io/Gamepack/escaperoad2",
+    "image": "/icons/escaperoad2.jpeg"
+  },
     {
     "name": "Dumb Ways to Die",
     "url": "https://milobuilder.github.io/Gamepack/dumbways2die",
