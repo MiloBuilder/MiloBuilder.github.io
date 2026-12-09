@@ -21,6 +21,12 @@
     "image": "/icons/jetskirace.webp",
     "category": "Sports"
   },
+  {
+    "name": "Escape Road",
+    "url": "https://milobuilder.github.io/Gamepack/escaperoad",
+    "image": "/icons/escape-road.webp",
+    "category": "Sports"
+  },
     {
     "name": "Dumb Ways to Die",
     "url": "https://milobuilder.github.io/Gamepack/dumbways2die",
