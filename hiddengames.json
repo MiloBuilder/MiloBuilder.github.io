@@ -15,6 +15,11 @@
     "url": "https://milobuilder.github.io/3dash",
     "image": "/icons/3dash.webp"
   },
+    {
+    "name": "Extreme Run 3D",
+    "url": "https://milobuilder.github.io/Gamepack/extremerun3d",
+    "image": "/icons/extreme-run-3d.avif"
+  },
   {
     "name": "Jetski Race",
     "url": "https://milobuilder.github.io/Gamepack/jetskirace",
