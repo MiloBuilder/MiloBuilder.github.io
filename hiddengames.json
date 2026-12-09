@@ -23,6 +23,12 @@
     "category": "Puzzle"
   },
     {
+    "name": "2048",
+    "url": "https://milobuilder.github.io/Gamepack/2048",
+    "image": "/icons/2048.png",
+    "category": "Puzzle"
+  },
+    {
     "name": "Omega Nugget Clicker",
     "url": "https://milobuilder.github.io/Gamepack/omeganuggetclicker",
     "image": "/icons/omeganuggetclicker.jpg",
