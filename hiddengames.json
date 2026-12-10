@@ -11,6 +11,11 @@
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNvhZ998yrrgi4g9hczQZ1s36YCXR2ymVhv625GeyLdpdnYDhuH_YJxQZ8-Z5TEB6HrA4q&s=10"
   },
   {
+    "name": "Paper.io 3D",
+    "url": "https://milobuilder.github.io/Gamepack/paperio3d",
+    "image": "/icons/paperio3d.jpeg"
+  },
+  {
     "name": "3Dash",
     "url": "https://milobuilder.github.io/3dash",
     "image": "/icons/3dash.webp"
