@@ -16,6 +16,11 @@
     "image": "/icons/paperio3d.jpeg"
   },
     {
+    "name": "Mini Shooters",
+    "url": "https://milobuilder.github.io/Gamepack/minishooters",
+    "image": "/icons/minishooters.jpg"
+  },
+    {
     "name": "Pixel Battlegrounds.io",
     "url": "https://milobuilder.github.io/Gamepack/pixelbattlegroundsio",
     "image": "/icons/pxelbattle.jpg"
