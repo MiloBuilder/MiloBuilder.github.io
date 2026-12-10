@@ -15,6 +15,11 @@
     "url": "https://milobuilder.github.io/Gamepack/paperio3d",
     "image": "/icons/paperio3d.jpeg"
   },
+    {
+    "name": "Paper.io",
+    "url": "https://milobuilder.github.io/Gamepack/paperio",
+    "image": "/icons/paperio.webp"
+  },
   {
     "name": "3Dash",
     "url": "https://milobuilder.github.io/3dash",
