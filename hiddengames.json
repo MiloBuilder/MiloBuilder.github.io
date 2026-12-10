@@ -16,6 +16,11 @@
     "image": "/icons/paperio3d.jpeg"
   },
     {
+    "name": "Pixel Battlegrounds.io",
+    "url": "https://milobuilder.github.io/Gamepack/pixelbattlegroundsio",
+    "image": "/icons/pxelbattle.jpg"
+  },
+    {
     "name": "Paper.io",
     "url": "https://milobuilder.github.io/Gamepack/paperio",
     "image": "/icons/paperio.webp"
