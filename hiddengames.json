@@ -16,6 +16,11 @@
     "image": "/icons/paperio3d.jpeg"
   },
     {
+    "name": "Ragdoll Archers",
+    "url": "https://milobuilder.github.io/Gamepack/ragdollarchers",
+    "image": "/icons/ragdollarchers.webp"
+  },
+    {
     "name": "Moto X3M",
     "url": "https://milobuilder.github.io/Gamepack/motox3m",
     "image": "/icons/motox3m.jpeg"
