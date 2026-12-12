@@ -16,6 +16,11 @@
     "image": "/icons/paperio3d.jpeg"
   },
     {
+    "name": "Space Waves",
+    "url": "https://milobuilder.github.io/Gamepack/spacewaves",
+    "image": "/icons/spacewaves.jpg"
+  },
+    {
     "name": "Crazy Cattle 3D",
     "url": "https://milobuilder.github.io/Gamepack/crazycattle3d",
     "image": "/icons/crazycattle.png"
