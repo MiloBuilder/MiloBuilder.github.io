@@ -16,6 +16,11 @@
     "image": "/icons/paperio3d.jpeg"
   },
     {
+    "name": "Moto X3M",
+    "url": "https://milobuilder.github.io/Gamepack/motox3m",
+    "image": "/icons/motox3m.jpeg"
+  },
+    {
     "name": "Dunk Shot",
     "url": "https://milobuilder.github.io/Gamepack/dunkshot",
     "image": "/icons/dunkshot.png"
