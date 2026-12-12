@@ -20,6 +20,11 @@
     "url": "https://milobuilder.github.io/Gamepack/crazycattle3d",
     "image": "/icons/crazycattle.png"
   },
+      {
+    "name": "Crazy Chicken 3D",
+    "url": "https://milobuilder.github.io/Gamepack/crazychicken3d",
+    "image": "/icons/crazychicken.png"
+  },
     {
     "name": "Ragdoll Archers",
     "url": "https://milobuilder.github.io/Gamepack/ragdollarchers",
