@@ -20,6 +20,11 @@
     "url": "https://milobuilder.github.io/Gamepack/dunkshot",
     "image": "/icons/dunkshot.png"
   },
+      {
+    "name": "Police Pursuit 2",
+    "url": "https://milobuilder.github.io/Gamepack/policepursuit2",
+    "image": "/icons/policepursuit2.jpeg"
+  },
   {
     "name": "Parking Fury",
     "url": "https://milobuilder.github.io/Gamepack/parkingfury",
