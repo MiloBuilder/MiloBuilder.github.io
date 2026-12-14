@@ -16,6 +16,11 @@
     "image": "/icons/paperio3d.jpeg"
   },
     {
+    "name": "Cry of Fear",
+    "url": "https://milobuilder.github.io/Gamepack/cryoffear",
+    "image": "/icons/cryoffear.jpg"
+  },
+    {
     "name": "Wave Rider",
     "url": "https://milobuilder.github.io/Gamepack/waverider",
     "image": "/icons/waverider.png"
