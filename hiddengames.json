@@ -16,6 +16,11 @@
     "image": "/icons/paperio3d.jpeg"
   },
     {
+    "name": "Wave Rider",
+    "url": "https://milobuilder.github.io/Gamepack/waverider",
+    "image": "/icons/waverider.png"
+  },
+    {
     "name": "Cluster Rush",
     "url": "https://milobuilder.github.io/Gamepack/clusterrush",
     "image": "/icons/clusterrush.jpeg"
